@@ -17,7 +17,7 @@ Celles-ci sont :
 Créé en 1979 par Trygve Reenskaud au Xerox Palo Alto Research Center, pour Smalltalk-79 (_voir langage smalltalk_) afin de structurer des interfaces gérant de grands jeux de données, le patron MVC a introduit la séparation des responsabilités logicielles entre le modèle (données), la vue (affichage) et le contrôleur (gestion des entrées). D'abord pensé avec 4 parties (model, view, thing, editor), il est formalisé en MVC dans Smalltalk-80 puis réinterprété en 1988 par deux anciens employés de PARC, notamment au niveau de la vue et du contrôleur. Il en découle plusieurs variantes comme HMVC, MVP ou MVVM, avant de s'imposer réellement sur le web à partir de 1996 avec WebObjects, avant d'être popularisé par des frameworks comme Spring (Java), Ruby on Rails et Django. Il est de nouveau formalisé, par Martin Fowler en 2003.
 
 
-## Eléments du patron :
+## _Eléments du patron :_
 
 ### Le Modèle :
 
@@ -31,6 +31,7 @@ La vue constitue la couche de présentation chargée de restituer visuellement l
 
 ### Le Contrôleur : 
 
+Le contrôleur se comporte comme le régulateur entre la Vue et le Modèle : il reçoit les requêtes ou interactions de l'utilisateur, les traduit en actions et coordonne la mise à jour des données ou de l'affichage
 
 
 
